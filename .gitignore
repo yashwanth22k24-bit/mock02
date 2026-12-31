@@ -1,0 +1,28 @@
+# Build & Flutter generated artifacts
+build/
+**/build/
+.dart_tool/
+**/.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# Android local config & secrets
+**/android/local.properties
+*.jks
+*.keystore
+*.p12
+*.key
+.env
+*.env
+
+# Logs & keylogger outputs
+*.log
+
+# IDE & OS temporary files
+.idea/
+**/.idea/
+*.iml
+.DS_Store
+Thumbs.db
